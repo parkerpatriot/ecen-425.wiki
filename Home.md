@@ -4,3 +4,6 @@
 This wiki contains various documentation, lab write-ups, and technical information as part of a project to create a x86 real-time operating system.
 
 
+
+[[Kernel Basics | Lab 4a: Kernel Basics]]
+
