@@ -1,4 +1,4 @@
-# Lab 4a
+# Lab 4a: Kernel Basics
 
 ---
 
