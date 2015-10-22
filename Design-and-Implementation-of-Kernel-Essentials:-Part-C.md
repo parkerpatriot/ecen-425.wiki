@@ -3,6 +3,7 @@
 
 ## Lab Summary
 
+
 Group: Rick Lyon & James Parker
 
 ### Time Estimate
