@@ -1,6 +1,10 @@
 # Lab 4c: Design and Implementation of Kernel Essentials
 ***
 
+## Lab Webpage
+
+[[Lab 4c Description | http://ece425web.groups.et.byu.net/stable/labs/lab4/lab4b.html]]
+
 ## Lab Summary
 
 This lab extends the kernel's functionality by adding several more key functions. With these extensions your kernel will be able to delay and switch between tasks. However, the application code for this lab will not fully exercise all these capabilities. 
