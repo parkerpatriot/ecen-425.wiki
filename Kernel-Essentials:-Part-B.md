@@ -1,5 +1,8 @@
 # Lab 4b: Design and Implementation of Kernel Essentials
 ***
+## Lab Webpage
+
+[[Lab 4B Description | http://ece425web.groups.et.byu.net/stable/labs/lab4/lab4b.html]]
 
 ## Lab Summary
 
