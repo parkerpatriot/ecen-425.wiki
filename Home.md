@@ -5,5 +5,7 @@ This wiki contains various documentation, lab write-ups, and technical informati
 
 
 
-[[Kernel Basics | Lab 4a: Kernel Basics]]
+[[Kernel Essentials: Part A]]
+[[Kernel Essentials: Part B]]
+[[Kernel Essentials: Part C]]
 
