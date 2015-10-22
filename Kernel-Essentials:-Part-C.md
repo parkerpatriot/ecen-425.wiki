@@ -3,7 +3,7 @@
 
 ## Lab Webpage
 
-[[Lab 4c Description | http://ece425web.groups.et.byu.net/stable/labs/lab4/lab4b.html]]
+[[Lab 4C Description | http://ece425web.groups.et.byu.net/stable/labs/lab4/lab4b.html]]
 
 ## Lab Summary
 
