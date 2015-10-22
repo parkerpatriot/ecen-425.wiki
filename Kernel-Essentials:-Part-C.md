@@ -13,7 +13,7 @@ Group: Rick Lyon & James Parker
 
 ### Time Estimate
 
-This lab essentially took not time because we used the code from this lab to ensure that our system was operating correctly during Lab 4b.
+This lab essentially took no time because we used the application code from this lab to ensure that our system was operating correctly during Lab 4b. As a result there were not changes needed to complete Lab 4c.
 
 ### Bugs
 
