@@ -5,7 +5,7 @@ This wiki contains various documentation, lab write-ups, and technical informati
 
 
 
-[[Kernel Essentials: Part A]]
-[[Kernel Essentials: Part B]]
-[[Kernel Essentials: Part C]]
+[[Kernel Essentials: Part A]]   
+[[Kernel Essentials: Part B]]   
+[[Kernel Essentials: Part C]]   
 
